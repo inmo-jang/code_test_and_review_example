@@ -16,4 +16,5 @@
 
 ### Added
 
+- Added `power(a,b)`function in `functions.py` to perform division.
 - Added `divide(a, b)` function in `functions.py` to perform division.
