@@ -5,7 +5,3 @@ def add(a, b):
 def minus(a, b):
     """Subtract b from a."""
     return a - b
-
-def power(a, b):
-    '''power a^b'''
-    return a ** b
